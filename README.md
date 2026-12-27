@@ -346,7 +346,7 @@ Du, Q., Yu, H., & Wang, X. (2026). WangLabTHU/DeepACE: (Datasets) Anchor-based e
 
 # License
 
-This code is released under the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license. You are free to use, share, and adapt the code for non-commercial purposes. Any commercial use requires separate permission from the copyright holders.
+This code is released under the MIT license. You are free to use, share, and adapt the code for non-commercial purposes. Any commercial use requires separate permission from the copyright holders.
 
 # Citations
 
